@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Observation Report - Entry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Daily Observation Report - Entry</h2>
+
+  <form id="observationForm">
+    <label>Date:</label>
+    <input type="date" id="date" required>
+
+    <label>Observation:</label>
+    <textarea id="observation" required></textarea>
+
+    <label>Photo Description:</label>
+    <input type="text" id="photoDesc" required>
+    <input type="file" id="photo" accept="image/*">
+
+    <label>Reported By:</label>
+    <input type="text" id="reportedBy" required>
+
+    <label>Department:</label>
+    <input type="text" id="department" required>
+
+    <label>Area Owner:</label>
+    <input type="text" id="areaOwner" required>
+
+    <label>Plant:</label>
+    <select id="plant" required>
+      <option value="">-- Select Plant --</option>
+      <option value="GAB">GAB</option>
+      <option value="NOVUS">NOVUS</option>
+      <option value="SDS">SDS</option>
+      <option value="BDC">BDC</option>
+    </select>
+
+    <label>Corrective Action Taken:</label>
+    <textarea id="correctiveAction" required></textarea>
+
+    <label>Corrective Action Date:</label>
+    <input type="date" id="correctiveDate" required>
+
+    <button type="submit">Save Report</button>
+  </form>
+
+  <p style="text-align:center; margin-top:20px;">
+    <a href="report.html">Go to Reports Page</a>
+  </p>
+
+  <script src="form.js"></script>
+</body>
+</html>
